@@ -1,0 +1,67 @@
+{
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.7.1/asset.schema.json",
+  "schema": 1,
+  "name": "microwave-keypad",
+  "title": "Microwave keypad",
+  "description": "An adjustable microwave oven control panel for Blender, with flat buttons, a dark window for the digits and a button that opens the door.",
+  "version": "1.0.0",
+  "type": "model",
+  "license": "CC0-1.0",
+  "repository": "https://github.com/StoryUniverseStudio/microwave-keypad",
+  "tags": ["appliance", "buttons", "electronics", "keypad", "kitchen", "microwave", "modern", "panel"],
+  "thumbnail": "images/thumbnail.jpg",
+  "blender": {"tested": "5.3"},
+  "presets": [
+    {
+      "id": "microwave-keypad",
+      "name": "Microwave keypad",
+      "offer": {"kind": "node_group", "name": "Microwave keypad"},
+      "settings": {},
+      "open": true
+    },
+    {
+      "id": "large-microwave-keypad",
+      "name": "Large microwave keypad",
+      "offer": {"kind": "node_group", "name": "Microwave keypad"},
+      "settings": {"Width": 0.13, "Height": 0.3},
+      "open": true
+    }
+  ],
+  "movement": [{"offer": {"kind": "node_group", "name": "Microwave keypad"}, "setting": "Button pushed", "kind": "slide"}],
+  "interface": {
+    "offers": [
+      {
+        "name": "Microwave keypad",
+        "kind": "node_group",
+        "file": "Microwave keypad.blend",
+        "settings": [
+          {"name": "Width", "type": "number", "unit": "m", "default": 0.105, "min": 0.08, "max": 0.2},
+          {"name": "Height", "type": "number", "unit": "m", "default": 0.244, "min": 0.18, "max": 0.45},
+          {"name": "Depth", "type": "number", "unit": "m", "default": 0.03, "min": 0.008, "max": 0.08},
+          {
+            "name": "Button pushed",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "The one that opens the door"
+          },
+          {"name": "Labels", "type": "boolean", "default": true},
+          {"name": "Seed", "type": "integer", "default": 1, "min": 0, "max": 100000},
+          {"name": "Edge wear", "type": "number", "unit": "factor", "default": 0.3, "min": 0.0, "max": 1.0},
+          {
+            "name": "Detail",
+            "type": "choice",
+            "default": "Hero",
+            "choices": ["Hero", "Standard", "Background"],
+            "description": "Hero for close-ups, Standard for a few metres away, Background for filling a scene"
+          }
+        ],
+        "slots": ["Panel", "Keys", "Open button", "Window", "Print", "Trim"],
+        "attributes": ["UVMap", "wear"]
+      },
+      {"name": "Microwave keypad", "kind": "object", "file": "Microwave keypad.blend"}
+    ]
+  }
+}
