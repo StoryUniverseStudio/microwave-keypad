@@ -4,7 +4,7 @@
   "name": "microwave-keypad",
   "title": "Microwave keypad",
   "description": "An adjustable microwave oven control panel for Blender, with flat buttons, a dark window for the digits and a button that opens the door.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "model",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/microwave-keypad",
